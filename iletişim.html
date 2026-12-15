@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife | İletişim</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-image: url("arka-plan.png");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        header {
+            height: 90px;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-size: 35px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #ed102d;
+        }
+
+        nav {
+            display: flex;
+            gap: 35px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #ed102d;
+            border-bottom: 2px solid #ed102d;
+        }
+
+        .baslik {
+            text-align: center;
+            margin: 45px 0 35px;
+        }
+
+        .baslik h1 {
+            font-size: 48px;
+            letter-spacing: 3px;
+        }
+
+        .baslik h1 span {
+            color: #ed102d;
+        }
+
+        .baslik p {
+            color: #ccc;
+            margin-top: 12px;
+            font-size: 18px;
+        }
+
+        .icerik {
+            max-width: 1100px;
+            margin: 0 auto 50px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 0.8fr 1.5fr;
+            gap: 25px;
+        }
+
+        .bilgi, .form-alani {
+            background: rgba(0, 0, 0, 0.88);
+            border: 1px solid #a90019;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 25px;
+        }
+
+        h2 span {
+            color: #ed102d;
+        }
+
+        .bilgi p {
+            color: #ccc;
+            margin: 22px 0;
+            line-height: 1.7;
+        }
+
+        .bilgi strong {
+            color: white;
+        }
+
+        .form-alani form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            background: #171717;
+            border: 1px solid #444;
+            border-radius: 8px;
+            color: white;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #ed102d;
+        }
+
+        select {
+            grid-column: span 2;
+        }
+
+        textarea {
+            grid-column: span 2;
+            height: 110px;
+            resize: vertical;
+        }
+
+        button {
+            grid-column: span 2;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #ed102d;
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #b9001c;
+        }
+
+        @media (max-width: 750px) {
+            header {
+                height: auto;
+                padding: 20px;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                gap: 10px;
+            }
+
+            nav a {
+                font-size: 15px;
+            }
+
+            .icerik {
+                grid-template-columns: 1fr;
+            }
+
+            .baslik h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">🏋 FIT<span>LIFE</span></a>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="egzersizler.html">Egzersizler</a>
+            <a href="iletisim.html" class="active">İletişim</a>
+        </nav>
+    </header>
+
+    <section class="baslik">
+        <h1>İLET<span>İŞİM</span></h1>
+        <p>Bize ulaşın, sorularınızı iletin.</p>
+    </section>
+
+    <main class="icerik">
+
+        <section class="bilgi">
+            <h2>İletişim <span>Bilgileri</span></h2>
+
+            <p>📍 <strong>Adres</strong><br>
+            İstanbul, Türkiye</p>
+
+            <p>✉ <strong>E-posta</strong><br>
+            info@fitlife.com</p>
+
+            <p>☎ <strong>Telefon</strong><br>
+            +90 555 000 00 00</p>
+
+            <hr style="border-color:#444; margin-top:30px;">
+
+            <p><strong>FitLife ile daha güçlü bir sen!</strong></p>
+        </section>
+
+        <section class="form-alani">
+            <h2>Bize <span>Katılın</span></h2>
+
+            <form>
+                <input type="text" placeholder="Adınız" required>
+
+                <input type="text" placeholder="Soyadınız" required>
+
+                <input type="tel" placeholder="Telefon Numaranız">
+
+                <input type="number" placeholder="Kilonuz (kg)">
+
+                <input type="number" placeholder="Boyunuz (cm)">
+
+                <input type="number" placeholder="Yaşınız">
+
+                <select required>
+                    <option value="">Hedefiniz nedir?</option>
+                    <option>Kilo vermek</option>
+                    <option>Kas geliştirmek</option>
+                    <option>Formda kalmak</option>
+                    <option>Sağlıklı yaşamak</option>
+                </select>
+
+                <textarea placeholder="Mesajınız..."></textarea>
+
+                <button type="submit">Gönder →</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife | Ana Sayfa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-image: url("arka-plan.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        header {
+            height: 100px;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+            border-bottom: 1px solid #444;
+        }
+
+        .logo {
+            font-size: 38px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #ed102d;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 19px;
+            padding: 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ed102d;
+            border-bottom: 2px solid #ed102d;
+        }
+
+        .hero {
+            padding: 150px 7% 80px;
+        }
+
+        .hero h1 {
+            font-size: 62px;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #ed102d;
+        }
+
+        .hero p {
+            color: #ddd;
+            font-size: 22px;
+            line-height: 1.6;
+            max-width: 650px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-red {
+            background: #ed102d;
+            color: white;
+        }
+
+        .btn-red:hover {
+            background: #b9001c;
+        }
+
+        .btn-outline {
+            border: 2px solid #ed102d;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: #ed102d;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                height: auto;
+                padding: 20px;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                gap: 5px;
+            }
+
+            nav a {
+                font-size: 15px;
+            }
+
+            .hero {
+                padding: 100px 6% 50px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <a href="index.html" class="logo">
+            🏋 FIT<span>LIFE</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="egzersizler.html">Egzersizler</a>
+            <a href="iletişim.html">İletişim</a>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <h1>
+            Daha Sağlıklı,<br>
+            Daha Güçlü <span>Sen!</span>
+        </h1>
+
+        <p>
+            FitLife ile hedeflerine ulaşmak artık çok daha kolay.
+            Kendini geliştir, gücünü keşfet ve daha sağlıklı
+            bir yaşam için ilk adımını at!
+        </p>
+
+        <div class="buttons">
+
+            <a href="egzersizler.html" class="btn btn-red">
+                Egzersizleri Keşfet
+            </a>
+
+            <a href="iletişim.html" class="btn btn-outline">
+                Bize Katıl
+            </a>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
